@@ -329,7 +329,9 @@
       ],
       "reminded": [
         "3",
-        "3"
+        "3",
+        "1",
+        "1"
       ]
     },
     "4383857": {
@@ -453,7 +455,10 @@
       "cats": [
         "TCC"
       ],
-      "reminded": []
+      "reminded": [
+        "3",
+        "3"
+      ]
     },
     "4416032": {
       "title": "Furnizim me 25 Kufje",
@@ -487,7 +492,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-11-30 13:51",
+  "last_run": "2026-11-30 14:01",
   "stats": {
     "2026-11-22": {
       "checks": 32,
@@ -542,7 +547,7 @@
       "grant_alerts": 0
     },
     "2026-11-30": {
-      "checks": 85,
+      "checks": 86,
       "new_tenders": 29,
       "matches": 1,
       "grant_alerts": 0
