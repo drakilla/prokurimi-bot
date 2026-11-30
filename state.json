@@ -554,10 +554,10 @@
       "errors": 12
     },
     "2026-12-01": {
-      "errors": 1
+      "errors": 2
     }
   },
-  "fail_count": 4,
+  "fail_count": 5,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
