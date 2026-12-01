@@ -467,7 +467,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-01 00:56",
+  "last_run": "2026-12-01 01:52",
   "stats": {
     "2026-11-22": {
       "checks": 32,
@@ -530,13 +530,13 @@
     },
     "2026-12-01": {
       "errors": 7,
-      "checks": 4,
+      "checks": 5,
       "new_tenders": 0,
       "matches": 0,
       "grant_alerts": 0
     }
   },
-  "fail_count": 5,
+  "fail_count": 0,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
