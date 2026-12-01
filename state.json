@@ -470,7 +470,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-01 12:41",
+  "last_run": "2026-12-01 12:51",
   "stats": {
     "2026-11-22": {
       "checks": 32,
@@ -533,7 +533,7 @@
     },
     "2026-12-01": {
       "errors": 7,
-      "checks": 71,
+      "checks": 72,
       "new_tenders": 1,
       "matches": 0,
       "grant_alerts": 0
@@ -1439,7 +1439,9 @@
         "https://podujeve.rks-gov.net/news/u-mbajt-edicioni-i-peste-i-manifestimit-letrar-adem-demaci/",
         "https://podujeve.rks-gov.net/news/u-mbajt-mbledhja-e-radhes-se-komitetit-per-politike-dhe-financa/",
         "https://podujeve.rks-gov.net/news/mes-rrenjeve-dhe-botes-bashkebisedim-me-te-rinjte-per-identitetin-kombetar/",
-        "https://podujeve.rks-gov.net/news/nxenesit-e-shkolles-shaban-shala-vizituan-komunen-e-podujeves/"
+        "https://podujeve.rks-gov.net/news/nxenesit-e-shkolles-shaban-shala-vizituan-komunen-e-podujeves/",
+        "https://podujeve.rks-gov.net/news/ne-shenim-te-28-nentorit-u-bene-homazhe-ne-kompleksin-memorial-te-deshmoreve-ne-penuhe/",
+        "https://podujeve.rks-gov.net/news/ne-galerine-e-arteve-ne-podujeve-u-hap-ekspozita-personale-perkujtimore-bajrush-behrami/"
       ],
       "https://fushekosove.rks-gov.net/": [
         "https://fushekosove.rks-gov.net",
@@ -1521,7 +1523,8 @@
         "https://fushekosove.rks-gov.net/news/ftese-manifestim-festiv-ne-nder-te-28-nentorit/",
         "https://fushekosove.rks-gov.net/news/28-nentori-shenohet-me-aktivitete-festive-ne-komunen-e-fushe-kosoves/",
         "https://fushekosove.rks-gov.net/news/investime-te-reja-ne-sport/",
-        "https://fushekosove.rks-gov.net/news/vazhdon-mirembajtja-e-rrugeve-pas-reshjeve-te-bores/"
+        "https://fushekosove.rks-gov.net/news/vazhdon-mirembajtja-e-rrugeve-pas-reshjeve-te-bores/",
+        "https://fushekosove.rks-gov.net/news/nisin-rrenimet-e-tarracave-ilegale-ne-fushe-kosove/"
       ],
       "https://lipjan.rks-gov.net/": [
         "https://lipjan.rks-gov.net",
@@ -1613,7 +1616,9 @@
         "https://lipjan.rks-gov.net/news/nenkryetarja-per-komunitete-ne-komunen-e-lipjanit-znj-mehreme-goliqi-ka-marre-pjese-ne-samitin-rajonal-per-luftimin-e-diskriminimit-ndaj-komuniteteve-rom-ashkali-dhe-egjiptian-i-cili-u-mbajt-ne-pri/",
         "https://lipjan.rks-gov.net/news/kryetari-ahmeti-merr-pjese-ne-aktivitetin-16-ditet-e-aktivizmit-kunder-dhunes-me-baze-gjinore/",
         "https://lipjan.rks-gov.net/news/kpf-mban-mbledhjen-e-9-te-me-radhe/",
-        "https://lipjan.rks-gov.net/news/komiteti-per-komunitete-ka-zhvilluar-punimet-e-mbledhjes-se-10-te-me-radhe/"
+        "https://lipjan.rks-gov.net/news/komiteti-per-komunitete-ka-zhvilluar-punimet-e-mbledhjes-se-10-te-me-radhe/",
+        "https://lipjan.rks-gov.net/news/kryetari-ahmeti-nenshkruan-kontratat-me-37-perfitues-te-granteve-ne-kuader-te-projektit-me-organizaten-help/",
+        "https://lipjan.rks-gov.net/news/u-mbajt-mbledhja-e-11-te-me-radhe-e-kuvendit-te-komunes-se-lipjanit/"
       ],
       "https://mitroviceejugut.rks-gov.net/": [
         "https://mitroviceejugut.rks-gov.net",
@@ -1738,7 +1743,10 @@
         "https://mitroviceejugut.rks-gov.net/news/ndricohet-objekti-i-komunes-se-mitrovices-ne-kuader-te-fushates-16-ditet-e-aktivizmit/",
         "https://mitroviceejugut.rks-gov.net/news/njoftim-per-qytetaret-2/",
         "https://mitroviceejugut.rks-gov.net/news/njoftim-per-mbledhje-komemorative-3/",
-        "https://mitroviceejugut.rks-gov.net/news/diskutim-publik-per-planin-komunal-te-sherbimeve-sociale-dhe-familjare-2027-2029/"
+        "https://mitroviceejugut.rks-gov.net/news/diskutim-publik-per-planin-komunal-te-sherbimeve-sociale-dhe-familjare-2027-2029/",
+        "https://mitroviceejugut.rks-gov.net/news/shfaqja-tomi-xheri-3-mirepritet-ne-presheve-dhe-bujanoc/",
+        "https://mitroviceejugut.rks-gov.net/news/sot-u-mbajt-mbledhja-komemorative-per-ti-dhene-lamtumiren-doktorit-nga-mitrovica-adem-ademi/",
+        "https://mitroviceejugut.rks-gov.net/news/ne-shenim-te-28-nentorit-vizitohet-kulla-e-isa-boletinit-nga-kreret-e-institucioneve-shteterore/"
       ],
       "https://luxdev.lu/en/news": [
         "https://luxdev.lu/en/mentions-legales/politique-concernant-les-cookies",
@@ -1815,7 +1823,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-01 09:48",
+    "last": "2026-12-01 12:51",
     "recent": [
       {
         "date": "26.11.2026",
@@ -1896,7 +1904,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 64
+      "https://www.kosovofunding.org/": 65
     }
   },
   "tg_offset": 211607680,
