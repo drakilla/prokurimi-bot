@@ -295,21 +295,6 @@
         "1"
       ]
     },
-    "4383857": {
-      "title": "‘‘Shërbimet e përkthimit për nevoja të MDAP-së’’",
-      "buyer": "MINISTRIA E DIGJITALIZIMIT DHE ADMINISTRATES PUBLIKE",
-      "deadline": "30.11.2026 14:00",
-      "value": "68,160.00",
-      "cats": [
-        "AI"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
-    },
     "4383816": {
       "title": "Furnizim me licencë softuerike për dedektimin e plagjiaturës dhe identifikimin e përmbajtjes së gjeneruar nga intelegjenca artificiale",
       "buyer": "UNIVERSITETI I PRISHTINËS",
@@ -317,21 +302,6 @@
       "value": "60,000.00",
       "cats": [
         "AI"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
-    },
-    "4380534": {
-      "title": "Shërbime për transmetimin e seancave të Kuvendit",
-      "buyer": "KUVENDI KOMUNAL- GJILAN",
-      "deadline": "30.11.2026 14:00",
-      "value": "95,000.00",
-      "cats": [
-        "TCC"
       ],
       "reminded": [
         "3",
@@ -405,7 +375,9 @@
       ],
       "reminded": [
         "3",
-        "3"
+        "3",
+        "1",
+        "1"
       ]
     },
     "4416032": {
@@ -470,7 +442,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-02 13:53",
+  "last_run": "2026-12-02 14:03",
   "stats": {
     "2026-11-23": {
       "checks": 93,
@@ -533,7 +505,7 @@
       "grant_alerts": 0
     },
     "2026-12-02": {
-      "checks": 84,
+      "checks": 85,
       "new_tenders": 28,
       "matches": 3,
       "grant_alerts": 0
