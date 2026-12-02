@@ -500,7 +500,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-02 09:59",
+  "last_run": "2026-12-02 10:09",
   "stats": {
     "2026-11-23": {
       "checks": 93,
@@ -563,7 +563,7 @@
       "grant_alerts": 0
     },
     "2026-12-02": {
-      "checks": 61,
+      "checks": 62,
       "new_tenders": 28,
       "matches": 3,
       "grant_alerts": 0
@@ -1819,7 +1819,8 @@
         "https://luxdev.lu/en/news/addressing-gender-based-violence-preventing-it-protecting-survivors-and-upholding-their-rights",
         "https://luxdev.lu/en/news/cop31-antalya-advancing-climate-action-beyond-negotiations",
         "https://luxdev.lu/en/news?page=28",
-        "https://luxdev.lu/en/news/celebrating-three-decades-lao-luxembourg-health-partnership-through-commemorative-book"
+        "https://luxdev.lu/en/news/celebrating-three-decades-lao-luxembourg-health-partnership-through-commemorative-book",
+        "https://luxdev.lu/en/news/unlocking-edtech-greentech-and-fintechdigital-services-innovation-potential-ukraine"
       ],
       "https://kcsfoundation.org/en/grants/": [
         "https://grants.kcsfoundation.org/?language=en",
@@ -1864,7 +1865,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-02 07:05",
+    "last": "2026-12-02 10:09",
     "recent": [
       {
         "date": "26.11.2026",
@@ -1945,7 +1946,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 71
+      "https://www.kosovofunding.org/": 72
     }
   },
   "tg_offset": 211607680,
