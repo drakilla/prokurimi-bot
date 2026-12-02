@@ -230,21 +230,6 @@
     "4423400"
   ],
   "matches": {
-    "4403986": {
-      "title": "Dekorimi i qytetit për festat e fundvitit",
-      "buyer": "KUVENDI KOMUNAL VITI",
-      "deadline": "30.11.2026 13:00",
-      "value": "25,000.00",
-      "cats": [
-        "TCC"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
-    },
     "4399025": {
       "title": "Sistemi per automatizimin e proceseve te monitorimit, detektimit dhe menaxhimit te mashtrimeve - FMS (Fraud Management System)",
       "buyer": "TELEKOMI I KOSOVËS SH.A.",
@@ -332,21 +317,6 @@
       "value": "60,000.00",
       "cats": [
         "AI"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
-    },
-    "4383762": {
-      "title": "Furnizimi, montimi, demontimi dhe transporti i ndriçimit dekorativ të Vitit të Ri në vendbanimet Leposaviq, Leshak dhe Soçanicë",
-      "buyer": "KUVENDI KOMUNAL LEPOSAVOQ",
-      "deadline": "30.11.2026 13:00",
-      "value": "18,201.50",
-      "cats": [
-        "TCC"
       ],
       "reminded": [
         "3",
@@ -500,7 +470,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-02 12:52",
+  "last_run": "2026-12-02 13:02",
   "stats": {
     "2026-11-23": {
       "checks": 93,
@@ -563,7 +533,7 @@
       "grant_alerts": 0
     },
     "2026-12-02": {
-      "checks": 78,
+      "checks": 79,
       "new_tenders": 28,
       "matches": 3,
       "grant_alerts": 0
