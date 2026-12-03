@@ -413,7 +413,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-03 16:14",
+  "last_run": "2026-12-03 16:24",
   "stats": {
     "2026-11-24": {
       "checks": 147,
@@ -475,7 +475,7 @@
       "grant_alerts": 0
     },
     "2026-12-03": {
-      "checks": 99,
+      "checks": 100,
       "new_tenders": 27,
       "matches": 0,
       "grant_alerts": 0,
