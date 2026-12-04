@@ -384,7 +384,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-04 01:31",
+  "last_run": "2026-12-04 01:41",
   "stats": {
     "2026-11-25": {
       "checks": 144,
@@ -447,9 +447,10 @@
       "errors": 1
     },
     "2026-12-04": {
-      "checks": 10,
+      "checks": 11,
       "new_tenders": 0,
-      "matches": 0
+      "matches": 0,
+      "grant_alerts": 1
     }
   },
   "fail_count": 0,
@@ -1463,7 +1464,8 @@
         "https://fushekosove.rks-gov.net/news/nisin-rrenimet-e-tarracave-ilegale-ne-fushe-kosove/",
         "https://fushekosove.rks-gov.net/news/nisin-punimet-per-renovimin-e-varrezave-te-martireve-ne-fushe-kosove/",
         "https://fushekosove.rks-gov.net/news/investime-te-reja-ne-sportin-shkollor-ne-fushe-kosove/",
-        "https://fushekosove.rks-gov.net/news/vazhdon-aksioni-per-lirimin-e-hapesirave-publike-2/"
+        "https://fushekosove.rks-gov.net/news/vazhdon-aksioni-per-lirimin-e-hapesirave-publike-2/",
+        "https://fushekosove.rks-gov.net/news/eshte-hapur-konkursi-per-zgjedhjen-e-laurateve-te-vitit-2026/"
       ],
       "https://lipjan.rks-gov.net/": [
         "https://lipjan.rks-gov.net",
@@ -1772,8 +1774,17 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-03 22:40",
+    "last": "2026-12-04 01:41",
     "recent": [
+      {
+        "date": "04.12.2026",
+        "text": "Është hapur konkursi për zgjedhjen e lauratëve të vitit 2026 03/12/2026 Drejtoria për Kulturë, Rini dhe Sport e Komunës së Fushë Kosovës shpall Konkurs publik për përzgjedhjen e laureatëve të vitit...",
+        "src": "Komuna e Fushe Kosoves",
+        "url": "https://fushekosove.rks-gov.net/news/eshte-hapur-konkursi-per-zgjedhjen-e-laurateve-te-vitit-2026/",
+        "tags": [
+          "TCC"
+        ]
+      },
       {
         "date": "26.11.2026",
         "text": "--> APLIKACIONI I GRANTEVE TË INOVACIONIT NË TEKNOLOGJINË E INFORMACIONIT DHE TË KOMUNIKIMIT (TIK ) 23/10/2026",
@@ -1853,7 +1864,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 84
+      "https://www.kosovofunding.org/": 85
     }
   },
   "tg_offset": 211607680,
