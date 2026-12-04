@@ -401,7 +401,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-04 22:51",
+  "last_run": "2026-12-04 23:01",
   "stats": {
     "2026-11-25": {
       "checks": 144,
@@ -464,7 +464,7 @@
       "errors": 1
     },
     "2026-12-04": {
-      "checks": 140,
+      "checks": 141,
       "new_tenders": 34,
       "matches": 1,
       "grant_alerts": 1
@@ -1721,7 +1721,10 @@
         "https://mitroviceejugut.rks-gov.net/news/java-e-personave-me-aftesi-te-kufizuara/",
         "https://mitroviceejugut.rks-gov.net/news/kryetari-faton-peci-perkujton-ditelindjen-e-presidentit-historik-dr-ibrahim-rugova/",
         "https://mitroviceejugut.rks-gov.net/news/mbahet-mbledhja-e-rregullt-e-kuvendit-te-komunes/",
-        "https://mitroviceejugut.rks-gov.net/news/kater-vite-pa-erion-kajtazin-mitrovica-e-perkujton-futbollistin-e-saj/"
+        "https://mitroviceejugut.rks-gov.net/news/kater-vite-pa-erion-kajtazin-mitrovica-e-perkujton-futbollistin-e-saj/",
+        "https://mitroviceejugut.rks-gov.net/news/kater-vite-pa-erion-kajtazin-mitrovica-e-perkujton-futbollistin-e-saj-2/",
+        "https://mitroviceejugut.rks-gov.net/news/nga-sot-edhe-zyrtarisht-rinia-paqja-dhe-siguria-ne-qender-te-politikave-komunale-ne-mitrovice-2/",
+        "https://mitroviceejugut.rks-gov.net/news/asambleja-voton-per-zhvillimin-e-mitrovices/"
       ],
       "https://luxdev.lu/en/news": [
         "https://luxdev.lu/en/mentions-legales/politique-concernant-les-cookies",
@@ -1799,7 +1802,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-04 19:58",
+    "last": "2026-12-04 23:01",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1889,7 +1892,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 91
+      "https://www.kosovofunding.org/": 92
     }
   },
   "tg_offset": 211607680,
