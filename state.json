@@ -450,10 +450,11 @@
       "checks": 15,
       "new_tenders": 0,
       "matches": 0,
-      "grant_alerts": 0
+      "grant_alerts": 0,
+      "errors": 1
     }
   },
-  "fail_count": 0,
+  "fail_count": 1,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
