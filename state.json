@@ -451,10 +451,10 @@
       "new_tenders": 0,
       "matches": 0,
       "grant_alerts": 0,
-      "errors": 2
+      "errors": 3
     }
   },
-  "fail_count": 2,
+  "fail_count": 3,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
@@ -1879,6 +1879,6 @@
       "https://www.kosovofunding.org/": 101
     }
   },
-  "tg_offset": 211607682,
+  "tg_offset": 211607683,
   "last_heartbeat": "2026-12-05"
 }
