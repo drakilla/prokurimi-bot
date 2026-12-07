@@ -416,7 +416,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-07 10:32",
+  "last_run": "2026-12-07 10:42",
   "stats": {
     "2026-11-28": {
       "checks": 147,
@@ -477,7 +477,7 @@
       "errors": 31
     },
     "2026-12-07": {
-      "checks": 65,
+      "checks": 66,
       "new_tenders": 27,
       "matches": 1,
       "grant_alerts": 0
@@ -1413,7 +1413,9 @@
         "https://podujeve.rks-gov.net/news/angazhohen-15-praktikante-me-pagese/",
         "https://podujeve.rks-gov.net/news/kryetari-bulliqi-mbajti-takim-me-operatoret-e-transportit-nderurban/",
         "https://podujeve.rks-gov.net/news/ne-teatrin-avdush-hasani-sonte-jepet-premiera-e-shfaqjes-pertej-faqes-se-librit/",
-        "https://podujeve.rks-gov.net/news/u-mbajt-debati-publik-per-ndryshimin-dhe-plotesimin-e-rregullores-per-menaxhimin-e-mbeturinave/"
+        "https://podujeve.rks-gov.net/news/u-mbajt-debati-publik-per-ndryshimin-dhe-plotesimin-e-rregullores-per-menaxhimin-e-mbeturinave/",
+        "https://podujeve.rks-gov.net/news/olimpiada-komunale-e-matematikes-2027/",
+        "https://podujeve.rks-gov.net/news/u-dha-premiera-e-shfaqjes-per-femije-pertej-faqes-se-librit/"
       ],
       "https://fushekosove.rks-gov.net/": [
         "https://fushekosove.rks-gov.net",
@@ -1737,7 +1739,9 @@
         "https://mitroviceejugut.rks-gov.net/news/kater-vite-pa-erion-kajtazin-mitrovica-e-perkujton-futbollistin-e-saj/",
         "https://mitroviceejugut.rks-gov.net/news/kater-vite-pa-erion-kajtazin-mitrovica-e-perkujton-futbollistin-e-saj-2/",
         "https://mitroviceejugut.rks-gov.net/news/nga-sot-edhe-zyrtarisht-rinia-paqja-dhe-siguria-ne-qender-te-politikave-komunale-ne-mitrovice-2/",
-        "https://mitroviceejugut.rks-gov.net/news/asambleja-voton-per-zhvillimin-e-mitrovices/"
+        "https://mitroviceejugut.rks-gov.net/news/asambleja-voton-per-zhvillimin-e-mitrovices/",
+        "https://mitroviceejugut.rks-gov.net/news/projekti-ne-udhekryqin-te-nena-tereze-drejt-perfundimit/",
+        "https://mitroviceejugut.rks-gov.net/news/mitrovica-hap-dyert-e-bashkepunimit-kulturor-ne-spanje/"
       ],
       "https://luxdev.lu/en/news": [
         "https://luxdev.lu/en/mentions-legales/politique-concernant-les-cookies",
@@ -1815,7 +1819,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-07 07:39",
+    "last": "2026-12-07 10:42",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1905,7 +1909,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 109
+      "https://www.kosovofunding.org/": 110
     }
   },
   "tg_offset": 211607683,
