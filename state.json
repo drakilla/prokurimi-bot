@@ -438,7 +438,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-08 17:03",
+  "last_run": "2026-12-08 17:13",
   "stats": {
     "2026-11-29": {
       "checks": 147,
@@ -499,7 +499,7 @@
       "grant_alerts": 0
     },
     "2026-12-08": {
-      "checks": 81,
+      "checks": 82,
       "new_tenders": 22,
       "matches": 1,
       "grant_alerts": 0,
@@ -891,7 +891,9 @@
         "https://minti.rks-gov.net/news/ministrja-kusari-lila-takoi-perfaqesuesit-e-vestronis-diskutohen-mundesite-per-investime-ne-industrine-e-gjelber/",
         "https://minti.rks-gov.net/news/ministrja-kusari-lila-ka-pritur-ne-takim-presidentin-e-marmara-group-foundation-dr-akkan-suver/",
         "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-08-12-2026/",
-        "https://minti.rks-gov.net/news/ministrja-kusari-lila-ne-pritjen-e-organizuar-nga-ambasada-gjermane-dhe-giz-i-vleresohet-partneriteti-me-gjermanine/"
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-ne-pritjen-e-organizuar-nga-ambasada-gjermane-dhe-giz-i-vleresohet-partneriteti-me-gjermanine/",
+        "https://minti.rks-gov.net/news/minti-dhe-ministria-per-kthim-dhe-komunitete-organizuan-seance-informuese-per-bizneset-ne-komunat-veriore/",
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-dialogu-me-sektorin-privat-thelbesor-per-avancimin-e-reformave-dhe-krijimin-e-mundesive-te-reja-te-zhvillimit/"
       ],
       "https://me.rks-gov.net/": [
         "https://me.rks-gov.net/fusheveprimi-i-ministrise-se-ekonomise/",
@@ -1535,7 +1537,9 @@
         "https://fushekosove.rks-gov.net/news/investime-te-reja-ne-sportin-shkollor-ne-fushe-kosove/",
         "https://fushekosove.rks-gov.net/news/vazhdon-aksioni-per-lirimin-e-hapesirave-publike-2/",
         "https://fushekosove.rks-gov.net/news/eshte-hapur-konkursi-per-zgjedhjen-e-laurateve-te-vitit-2026/",
-        "https://fushekosove.rks-gov.net/news/kuvendi-i-komunes-se-fushe-kosoves-ka-mbajtur-mbledhjen-e-njembedhjete-te-rregullt/"
+        "https://fushekosove.rks-gov.net/news/kuvendi-i-komunes-se-fushe-kosoves-ka-mbajtur-mbledhjen-e-njembedhjete-te-rregullt/",
+        "https://fushekosove.rks-gov.net/news/vazhdojne-punimet-per-asfaltimin-e-rruges-ne-kuzmin/",
+        "https://fushekosove.rks-gov.net/news/njoftim-per-qytetaret-14/"
       ],
       "https://lipjan.rks-gov.net/": [
         "https://lipjan.rks-gov.net",
@@ -1854,7 +1858,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-08 14:11",
+    "last": "2026-12-08 17:13",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1944,7 +1948,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 119
+      "https://www.kosovofunding.org/": 120
     }
   },
   "tg_offset": 211607683,
