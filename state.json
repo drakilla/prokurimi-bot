@@ -209,7 +209,29 @@
     "4433215",
     "4433235",
     "4433274",
-    "4433351"
+    "4433351",
+    "4433670",
+    "4433740",
+    "4433802",
+    "4434150",
+    "4434266",
+    "4434427",
+    "4434470",
+    "4434475",
+    "4434587",
+    "4435116",
+    "4435207",
+    "4435208",
+    "4435251",
+    "4435259",
+    "4435283",
+    "4435315",
+    "4435321",
+    "4435349",
+    "4435385",
+    "4435416",
+    "4435432",
+    "4435557"
   ],
   "matches": {
     "4399025": {
@@ -402,10 +424,30 @@
         "TCC"
       ],
       "reminded": []
+    },
+    "4434427": {
+      "title": "Shërbimet e përkrahjes për servera - Ritender",
+      "buyer": "INFRASTRUKTURA E HEKURUDHAVE TË KOSOVËS- INFRAKOS SH.A.",
+      "deadline": "15.12.2026 14:00",
+      "value": "7,000.00",
+      "cats": [
+        "AI"
+      ],
+      "reminded": []
+    },
+    "4435557": {
+      "title": "“Avancimi dhe mirëmbajtja e web faqes së Agjencisë dhe hostimi ne Cloud”",
+      "buyer": "AGJENCIA PËR PARANDALIMIN E KORRUPSIONIT",
+      "deadline": "15.12.2026 13:30",
+      "value": "7,000.00",
+      "cats": [
+        "AI"
+      ],
+      "reminded": []
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-09 02:51",
+  "last_run": "2026-12-09 03:01",
   "stats": {
     "2026-11-30": {
       "checks": 132,
@@ -467,9 +509,9 @@
       "errors": 20
     },
     "2026-12-09": {
-      "checks": 17,
-      "new_tenders": 0,
-      "matches": 0,
+      "checks": 18,
+      "new_tenders": 22,
+      "matches": 2,
       "grant_alerts": 0
     }
   },
