@@ -383,7 +383,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-10 14:41",
+  "last_run": "2026-12-10 14:51",
   "stats": {
     "2026-12-01": {
       "errors": 7,
@@ -444,7 +444,7 @@
       "grant_alerts": 0
     },
     "2026-12-10": {
-      "checks": 89,
+      "checks": 90,
       "new_tenders": 22,
       "matches": 2,
       "grant_alerts": 0,
@@ -1157,7 +1157,8 @@
         "https://prishtina.rks-gov.net/news/ftese-per-aplikim-per-anetare-te-komisionit-vleresues-per-shqyrtimin-dhe-vleresimin-e-kerkesave-individuale-per-ndarjen-e-subvencioneve-ne-fushen-e-sherbimeve-sociale-dhe-familjare-per-individet-fam-2/",
         "https://prishtina.rks-gov.net/news/per-lagje-me-te-gjelbra-te-vendosim-dhe-te-kujdesemi-se-bashku/",
         "https://prishtina.rks-gov.net/news/per-lagje-me-te-gjelbra-te-vendosim-dhe-te-kujdesemi-se-bashku-2/",
-        "https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-nente-e-kuvendit-te-kryeqytetit/"
+        "https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-nente-e-kuvendit-te-kryeqytetit/",
+        "https://prishtina.rks-gov.net/news/komuna-e-prishtines-organizon-diskutim-te-pergjithshem-publik-14/"
       ],
       "https://gjakova.rks-gov.net/": [
         "https://gjakova.rks-gov.net",
@@ -1825,7 +1826,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-10 11:49",
+    "last": "2026-12-10 14:51",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1915,7 +1916,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 134
+      "https://www.kosovofunding.org/": 135
     }
   },
   "tg_offset": 211607683,
