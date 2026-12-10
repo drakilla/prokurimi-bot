@@ -211,7 +211,29 @@
     "4435385",
     "4435416",
     "4435432",
-    "4435557"
+    "4435557",
+    "4435915",
+    "4436001",
+    "4436027",
+    "4436511",
+    "4436549",
+    "4436616",
+    "4436984",
+    "4437218",
+    "4437258",
+    "4437367",
+    "4437415",
+    "4437479",
+    "4437580",
+    "4437591",
+    "4437665",
+    "4437688",
+    "4437693",
+    "4437717",
+    "4437853",
+    "4437988",
+    "4438004",
+    "4438010"
   ],
   "matches": {
     "4399025": {
@@ -336,10 +358,30 @@
         "AI"
       ],
       "reminded": []
+    },
+    "4437580": {
+      "title": "Dekorimi i objektit te Drejtorisë për festat e fund vitit- Ritender",
+      "buyer": "Kompania Rajonale e Ujësjellësit GJAKOVA SH.A.",
+      "deadline": "15.12.2026 13:00",
+      "value": "3,500.00",
+      "cats": [
+        "TCC"
+      ],
+      "reminded": []
+    },
+    "4437693": {
+      "title": "Furnizim Montim dhe Servisim (Kamera, Paisje tjera të TIK-ut, Mikroskopa, Smart Board 75 4K UHD)",
+      "buyer": "KUVENDI KOMUNAL MITROVICË",
+      "deadline": "14.12.2026 12:00",
+      "value": "5,850.00",
+      "cats": [
+        "TCC"
+      ],
+      "reminded": []
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-10 02:51",
+  "last_run": "2026-12-10 03:01",
   "stats": {
     "2026-12-01": {
       "errors": 7,
@@ -400,9 +442,9 @@
       "grant_alerts": 0
     },
     "2026-12-10": {
-      "checks": 18,
-      "new_tenders": 0,
-      "matches": 0,
+      "checks": 19,
+      "new_tenders": 22,
+      "matches": 2,
       "grant_alerts": 0
     }
   },
