@@ -371,7 +371,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-11 15:01",
+  "last_run": "2026-12-11 15:11",
   "stats": {
     "2026-12-02": {
       "checks": 145,
@@ -432,7 +432,7 @@
       "errors": 1
     },
     "2026-12-11": {
-      "checks": 92,
+      "checks": 93,
       "new_tenders": 21,
       "matches": 0,
       "grant_alerts": 0
@@ -1145,7 +1145,8 @@
         "https://prishtina.rks-gov.net/news/per-lagje-me-te-gjelbra-te-vendosim-dhe-te-kujdesemi-se-bashku/",
         "https://prishtina.rks-gov.net/news/per-lagje-me-te-gjelbra-te-vendosim-dhe-te-kujdesemi-se-bashku-2/",
         "https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-nente-e-kuvendit-te-kryeqytetit/",
-        "https://prishtina.rks-gov.net/news/komuna-e-prishtines-organizon-diskutim-te-pergjithshem-publik-14/"
+        "https://prishtina.rks-gov.net/news/komuna-e-prishtines-organizon-diskutim-te-pergjithshem-publik-14/",
+        "https://prishtina.rks-gov.net/thirrje-publike/thirrje-publike-per-aplikim-bashkemenaxhimi-i-projektit-deep-space-8k-prishtina-by-ars-electronica/"
       ],
       "https://gjakova.rks-gov.net/": [
         "https://gjakova.rks-gov.net",
@@ -1592,7 +1593,10 @@
         "https://lipjan.rks-gov.net/news/shenohet-dita-nderkombetare-e-personave-me-aftesi-te-kufizuara/",
         "https://lipjan.rks-gov.net/news/kryetari-ahmeti-priti-ne-takim-perfaqesuesit-e-kf-ulpiana/",
         "https://lipjan.rks-gov.net/news/u-mbajt-takimi-i-pare-i-grupit-te-grave-asambliste-te-lipjanit/",
-        "https://lipjan.rks-gov.net/thirrje-publike/thirrje-publike-per-ojq-lipjani-feston-19-vjet-shtet/"
+        "https://lipjan.rks-gov.net/thirrje-publike/thirrje-publike-per-ojq-lipjani-feston-19-vjet-shtet/",
+        "https://lipjan.rks-gov.net/news/kryetari-ahmeti-mori-pjese-ne-perurimin-e-mishtores-se-shoqates-jetimat-e-ballkanit-ne-lipjan/",
+        "https://lipjan.rks-gov.net/news/permbyllen-aktivitetet-ne-kuader-te-fushates-16-ditet-e-aktivizmit-kunder-dhunes-me-baze-gjinore/",
+        "https://lipjan.rks-gov.net/event/ftese-per-mbledhjen-e-12-te-te-kuvendit-te-komunes-se-lipjanit/"
       ],
       "https://mitroviceejugut.rks-gov.net/": [
         "https://mitroviceejugut.rks-gov.net",
@@ -1774,7 +1778,8 @@
         "https://luxdev.lu/en/news/luxdevs-team-lao-pdr-unites-end-gender-based-violence",
         "https://luxdev.lu/en/news/improving-villagers-access-finance-local-development-programme-establishes-village-revolving",
         "https://luxdev.lu/en/news/luxembourg-supports-stronger-disaster-risk-governance-across-four-provinces-lao-pdr",
-        "https://luxdev.lu/en/news/luxembourg-development-cooperation-backs-high-impact-business-innovations-mongolia"
+        "https://luxdev.lu/en/news/luxembourg-development-cooperation-backs-high-impact-business-innovations-mongolia",
+        "https://luxdev.lu/en/news/luxdev-awarded-certificate-merit-vietnamese-ministry-finance"
       ],
       "https://kcsfoundation.org/en/grants/": [
         "https://grants.kcsfoundation.org/?language=en",
@@ -1819,7 +1824,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-11 12:09",
+    "last": "2026-12-11 15:11",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1909,7 +1914,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 142
+      "https://www.kosovofunding.org/": 143
     }
   },
   "tg_offset": 211607683,
