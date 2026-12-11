@@ -376,11 +376,14 @@
       "cats": [
         "TCC"
       ],
-      "reminded": []
+      "reminded": [
+        "3",
+        "3"
+      ]
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-11 11:59",
+  "last_run": "2026-12-11 12:09",
   "stats": {
     "2026-12-02": {
       "checks": 145,
@@ -441,7 +444,7 @@
       "errors": 1
     },
     "2026-12-11": {
-      "checks": 73,
+      "checks": 74,
       "new_tenders": 21,
       "matches": 0,
       "grant_alerts": 0
@@ -1600,7 +1603,8 @@
         "https://lipjan.rks-gov.net/news/komuna-e-lipjanit-organizon-punetori-per-monitorimin-dhe-vleresimin-e-zbatimit-te-planit-te-veprimit-per-personat-me-aftesi-te-kufizuara-2024-2027/",
         "https://lipjan.rks-gov.net/news/shenohet-dita-nderkombetare-e-personave-me-aftesi-te-kufizuara/",
         "https://lipjan.rks-gov.net/news/kryetari-ahmeti-priti-ne-takim-perfaqesuesit-e-kf-ulpiana/",
-        "https://lipjan.rks-gov.net/news/u-mbajt-takimi-i-pare-i-grupit-te-grave-asambliste-te-lipjanit/"
+        "https://lipjan.rks-gov.net/news/u-mbajt-takimi-i-pare-i-grupit-te-grave-asambliste-te-lipjanit/",
+        "https://lipjan.rks-gov.net/thirrje-publike/thirrje-publike-per-ojq-lipjani-feston-19-vjet-shtet/"
       ],
       "https://mitroviceejugut.rks-gov.net/": [
         "https://mitroviceejugut.rks-gov.net",
@@ -1741,7 +1745,10 @@
         "https://mitroviceejugut.rks-gov.net/news/mitrovica-hap-dyert-e-bashkepunimit-kulturor-ne-spanje/",
         "https://mitroviceejugut.rks-gov.net/news/njesia-per-te-drejtat-e-njeriut-dhe-asambleja-e-femijeve-shenojne-diten-nderkombetare-te-te-drejtave-te-njeriut/",
         "https://mitroviceejugut.rks-gov.net/news/u-mbajt-takim-avokues-dhe-sensibilizues-per-mbrojtjen-e-grave-nga-dhuna-me-baze-gjinore/",
-        "https://mitroviceejugut.rks-gov.net/news/po-jetesohet-parku-industrial-ne-frasher-projekt-me-ndikim-ne-zhvillimin-ekonomik/"
+        "https://mitroviceejugut.rks-gov.net/news/po-jetesohet-parku-industrial-ne-frasher-projekt-me-ndikim-ne-zhvillimin-ekonomik/",
+        "https://mitroviceejugut.rks-gov.net/news/asfaltohen-tete-rrugica-ne-lagjen-bair-dhe-frasher-te-vogel/",
+        "https://mitroviceejugut.rks-gov.net/news/dialog-dhe-planifikim-i-perbashket-per-komunitete-me-te-sigurta-dhe-gjitheperfshirese/",
+        "https://mitroviceejugut.rks-gov.net/news/kryetari-faton-peci-mori-pjese-ne-premieren-e-shfaqjes-gjeneral-boletini/"
       ],
       "https://luxdev.lu/en/news": [
         "https://luxdev.lu/en/mentions-legales/politique-concernant-les-cookies",
@@ -1824,7 +1831,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-11 09:06",
+    "last": "2026-12-11 12:09",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1914,7 +1921,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 141
+      "https://www.kosovofunding.org/": 142
     }
   },
   "tg_offset": 211607683,
