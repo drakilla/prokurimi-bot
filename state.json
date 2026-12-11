@@ -433,10 +433,11 @@
       "errors": 25
     },
     "2026-12-12": {
-      "errors": 1
+      "errors": 2,
+      "grant_alerts": 0
     }
   },
-  "fail_count": 22,
+  "fail_count": 23,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
@@ -1823,7 +1824,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-11 21:17",
+    "last": "2026-12-12 00:18",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1913,8 +1914,8 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 145,
-      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 2
+      "https://www.kosovofunding.org/": 146,
+      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 3
     }
   },
   "tg_offset": 211607683,
