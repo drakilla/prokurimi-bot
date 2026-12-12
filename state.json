@@ -433,11 +433,11 @@
       "errors": 25
     },
     "2026-12-12": {
-      "errors": 107,
+      "errors": 108,
       "grant_alerts": 0
     }
   },
-  "fail_count": 128,
+  "fail_count": 129,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
@@ -919,7 +919,8 @@
         "https://me.rks-gov.net/wp-content/uploads/2026/12/DSC9549-scaled.jpg",
         "https://me.rks-gov.net/wp-content/uploads/2026/12/DSC9664-scaled.jpg",
         "https://me.rks-gov.net/wp-content/uploads/2026/12/DSC9580-scaled.jpg",
-        "https://me.rks-gov.net/wp-content/uploads/2026/12/DSC9541-scaled.jpg"
+        "https://me.rks-gov.net/wp-content/uploads/2026/12/DSC9541-scaled.jpg",
+        "https://me.rks-gov.net/blog/qeveria-obligon-kek-un-te-siguroje-energjine-elektrike-qe-mungon-nga-njesia-b1-per-te-rritur-sigurine-e-furnizimit/"
       ],
       "https://ojqfinancime.rks-gov.net/": [
         "https://ojqfinancime.rks-gov.net/",
@@ -1825,7 +1826,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-12 19:43",
+    "last": "2026-12-12 22:46",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1915,7 +1916,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 151
+      "https://www.kosovofunding.org/": 152
     }
   },
   "tg_offset": 211607683,
