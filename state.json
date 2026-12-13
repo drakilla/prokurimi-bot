@@ -233,21 +233,6 @@
     "4439782"
   ],
   "matches": {
-    "4399025": {
-      "title": "Sistemi per automatizimin e proceseve te monitorimit, detektimit dhe menaxhimit te mashtrimeve - FMS (Fraud Management System)",
-      "buyer": "TELEKOMI I KOSOVËS SH.A.",
-      "deadline": "10.12.2026 14:00",
-      "value": "120,000.00",
-      "cats": [
-        "AI"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
-    },
     "4396717": {
       "title": "Ritender Angazhimi i Ekspertëve Individualë për 12 Pozita të Specializuara në Fusha të Ndryshme Profesionale",
       "buyer": "Ministria e Mjedisit dhe Planifikimi Hapësinor",
@@ -266,7 +251,10 @@
       "cats": [
         "AI"
       ],
-      "reminded": []
+      "reminded": [
+        "3",
+        "3"
+      ]
     },
     "4406396": {
       "title": "Ofrimi i shërbimeve si ekspert i lartë për transformim digjital, arkitekturë dhe Modernizim të Sistemit Tatimor sipas kërkesave të AK-së",
@@ -278,7 +266,9 @@
       ],
       "reminded": [
         "3",
-        "3"
+        "3",
+        "1",
+        "1"
       ]
     },
     "4418988": {
@@ -290,21 +280,6 @@
         "AI"
       ],
       "reminded": []
-    },
-    "4423313": {
-      "title": "041 - Dekorimi i qytetit të Skenderajt për festat e fundvitit",
-      "buyer": "K.K. SKENDERAJ",
-      "deadline": "11.12.2026 14:00",
-      "value": "20,000.00",
-      "cats": [
-        "TCC"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
     },
     "4429731": {
       "title": "“Zhvillimi , mirëmbajtja dhe përditësimi i ueb faqeve të IRK-ve dhe hostimi në Publik Cloud”",
@@ -334,7 +309,10 @@
       "cats": [
         "AI"
       ],
-      "reminded": []
+      "reminded": [
+        "3",
+        "3"
+      ]
     },
     "4435557": {
       "title": "“Avancimi dhe mirëmbajtja e web faqes së Agjencisë dhe hostimi ne Cloud”",
@@ -344,7 +322,10 @@
       "cats": [
         "AI"
       ],
-      "reminded": []
+      "reminded": [
+        "3",
+        "3"
+      ]
     },
     "4437580": {
       "title": "Dekorimi i objektit te Drejtorisë për festat e fund vitit- Ritender",
@@ -354,7 +335,10 @@
       "cats": [
         "TCC"
       ],
-      "reminded": []
+      "reminded": [
+        "3",
+        "3"
+      ]
     },
     "4437693": {
       "title": "Furnizim Montim dhe Servisim (Kamera, Paisje tjera të TIK-ut, Mikroskopa, Smart Board 75 4K UHD)",
@@ -366,12 +350,14 @@
       ],
       "reminded": [
         "3",
-        "3"
+        "3",
+        "1",
+        "1"
       ]
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-11 20:27",
+  "last_run": "2026-12-13 18:58",
   "stats": {
     "2026-12-04": {
       "checks": 146,
@@ -431,10 +417,13 @@
     },
     "2026-12-13": {
       "errors": 116,
-      "grant_alerts": 0
+      "grant_alerts": 0,
+      "checks": 1,
+      "new_tenders": 0,
+      "matches": 0
     }
   },
-  "fail_count": 252,
+  "fail_count": 0,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
