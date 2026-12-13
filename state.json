@@ -430,11 +430,11 @@
       "grant_alerts": 0
     },
     "2026-12-13": {
-      "errors": 67,
+      "errors": 68,
       "grant_alerts": 0
     }
   },
-  "fail_count": 203,
+  "fail_count": 204,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
