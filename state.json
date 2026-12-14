@@ -295,7 +295,9 @@
       ],
       "reminded": [
         "3",
-        "3"
+        "3",
+        "1",
+        "1"
       ]
     },
     "4435557": {
@@ -345,7 +347,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-14 13:56",
+  "last_run": "2026-12-14 14:07",
   "stats": {
     "2026-12-05": {
       "checks": 147,
@@ -405,7 +407,7 @@
       "matches": 0
     },
     "2026-12-14": {
-      "checks": 85,
+      "checks": 86,
       "new_tenders": 13,
       "matches": 0,
       "grant_alerts": 0,
