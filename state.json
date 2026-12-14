@@ -328,7 +328,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-14 08:00",
+  "last_run": "2026-12-14 08:10",
   "stats": {
     "2026-12-05": {
       "checks": 147,
@@ -388,7 +388,7 @@
       "matches": 0
     },
     "2026-12-14": {
-      "checks": 50,
+      "checks": 51,
       "new_tenders": 0,
       "matches": 0,
       "grant_alerts": 0
@@ -659,7 +659,8 @@
         "https://minti.rks-gov.net/wp-content/uploads/2026/10/UDHEZUESI-PER-SKEMEN-E-GRANTEVE-PER-MBESHTETJEN-E-GRAVE-NDERMARRESE-NE-INOVACION.docx",
         "https://minti.rks-gov.net/wp-content/uploads/2026/10/APLIKACIONI-I-GRANTEVE-TE-INOVACIONIT-NE-TEKNOLOGJINE-E-INFORMACIONIT-DHE-TE-KOMUNIKIMIT-TIK-.docx",
         "https://minti.rks-gov.net/wp-content/uploads/2026/11/LISTA-PRELIMINARE-ME-NDERMARRJET-PERFITUESE-NGA-SKEMA-E-GRANTEVE-PER-PERKRAHJE-TE-NDERMARRJEVE-PER-INOVACION-NE-TEKNOLOGJINE-INFORMATIVE-DHE-TE-KOMUNIKIMIT-ITIK.pdf",
-        "https://minti.rks-gov.net/wp-content/uploads/2026/12/LISTA-PRELIMINARE-ME-NDERMARRJET-PERFITUESE-NGA-SKEMA-E-GRANTEVE-PER-MBESHTETJEN-E-GRAVE-NDERMARRESE-NE-INOVACION.pdf"
+        "https://minti.rks-gov.net/wp-content/uploads/2026/12/LISTA-PRELIMINARE-ME-NDERMARRJET-PERFITUESE-NGA-SKEMA-E-GRANTEVE-PER-MBESHTETJEN-E-GRAVE-NDERMARRESE-NE-INOVACION.pdf",
+        "https://minti.rks-gov.net/wp-content/uploads/2026/12/LISTA-PERFUNDIMTARE-ME-NDERMARRJET-PERFITUESE-NGA-SKEMA-E-GRANTEVE-PER-SUBVENCIONIMIN-E-BIZNESEVE-ME-PRONESI-TE-GRAVE-NDERMARRESE.pdf"
       ],
       "https://minti.rks-gov.net/lajme/": [
         "https://minti.rks-gov.net",
@@ -1783,7 +1784,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-14 05:08",
+    "last": "2026-12-14 08:10",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1873,7 +1874,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 162
+      "https://www.kosovofunding.org/": 163
     }
   },
   "tg_offset": 211607683,
