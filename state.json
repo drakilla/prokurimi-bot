@@ -328,7 +328,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-14 04:58",
+  "last_run": "2026-12-14 05:08",
   "stats": {
     "2026-12-05": {
       "checks": 147,
@@ -388,7 +388,7 @@
       "matches": 0
     },
     "2026-12-14": {
-      "checks": 31,
+      "checks": 32,
       "new_tenders": 0,
       "matches": 0,
       "grant_alerts": 0
@@ -1783,7 +1783,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-14 02:06",
+    "last": "2026-12-14 05:08",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1873,7 +1873,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 161
+      "https://www.kosovofunding.org/": 162
     }
   },
   "tg_offset": 211607683,
