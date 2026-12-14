@@ -341,7 +341,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-14 11:04",
+  "last_run": "2026-12-14 11:15",
   "stats": {
     "2026-12-05": {
       "checks": 147,
@@ -401,7 +401,7 @@
       "matches": 0
     },
     "2026-12-14": {
-      "checks": 68,
+      "checks": 69,
       "new_tenders": 13,
       "matches": 0,
       "grant_alerts": 0,
@@ -1370,7 +1370,10 @@
         "https://podujeve.rks-gov.net/news/u-dha-premiera-e-shfaqjes-per-femije-pertej-faqes-se-librit/",
         "https://podujeve.rks-gov.net/news/vazhdon-perkrahja-e-fermereve-me-mekanizem-bujqesor-shperndahen-30-motokultivatore-me-freza-dhe-6-mbjellese-mekanike/",
         "https://podujeve.rks-gov.net/news/rezultatet-nga-olimpiada-komunale-e-matematikes-2027/",
-        "https://podujeve.rks-gov.net/news/shperndahen-60-freza-per-fermere/"
+        "https://podujeve.rks-gov.net/news/shperndahen-60-freza-per-fermere/",
+        "https://podujeve.rks-gov.net/news/njoftim-per-zgjatjen-e-afatit-te-konsultimit-publik/",
+        "https://podujeve.rks-gov.net/news/komuna-e-podujeves-vazhdon-mbeshtetjen-per-bizneset-dhe-ndermarrjet-publike/",
+        "https://podujeve.rks-gov.net/news/anetare-te-kuvendit-komunal-dhe-ekzekutivit-te-podujeves-vizituan-bashkine-e-kavajes/"
       ],
       "https://fushekosove.rks-gov.net/": [
         "https://fushekosove.rks-gov.net",
@@ -1798,7 +1801,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-14 08:10",
+    "last": "2026-12-14 11:15",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1888,7 +1891,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 163
+      "https://www.kosovofunding.org/": 164
     }
   },
   "tg_offset": 211607683,
