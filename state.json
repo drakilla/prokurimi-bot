@@ -242,21 +242,6 @@
         "1"
       ]
     },
-    "4406396": {
-      "title": "Ofrimi i shërbimeve si ekspert i lartë për transformim digjital, arkitekturë dhe Modernizim të Sistemit Tatimor sipas kërkesave të AK-së",
-      "buyer": "ADMINISTRATA TATIMORE E KOSOVËS",
-      "deadline": "14.12.2026 13:30",
-      "value": "72,000.00",
-      "cats": [
-        "AI"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
-    },
     "4418988": {
       "title": "“Shërbime te përkthimit me shkrim dhe simulant verbal LLot 1 dhe LLot 2”",
       "buyer": "MINISTRIA E PUNËVE TË BRENDSHME",
@@ -332,21 +317,6 @@
         "1"
       ]
     },
-    "4437693": {
-      "title": "Furnizim Montim dhe Servisim (Kamera, Paisje tjera të TIK-ut, Mikroskopa, Smart Board 75 4K UHD)",
-      "buyer": "KUVENDI KOMUNAL MITROVICË",
-      "deadline": "14.12.2026 12:00",
-      "value": "5,850.00",
-      "cats": [
-        "TCC"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
-    },
     "4443902": {
       "title": "Shërbime të përkthimeve",
       "buyer": "MINISTRIA E PUNËVE TË JASHTME",
@@ -359,7 +329,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-16 10:53",
+  "last_run": "2026-12-16 16:09",
   "stats": {
     "2026-12-07": {
       "checks": 146,
@@ -419,7 +389,7 @@
       "grant_alerts": 0
     },
     "2026-12-16": {
-      "checks": 67,
+      "checks": 68,
       "new_tenders": 17,
       "matches": 0,
       "grant_alerts": 0
@@ -1496,7 +1466,8 @@
         "https://fushekosove.rks-gov.net/news/vazhdojne-punimet-per-asfaltimin-e-rruges-ne-kuzmin/",
         "https://fushekosove.rks-gov.net/news/njoftim-per-qytetaret-14/",
         "https://fushekosove.rks-gov.net/news/vazhdon-lirimi-i-hapesirave-publike/",
-        "https://fushekosove.rks-gov.net/news/njoftim-per-qytetaret-e-fushe-kosoves/"
+        "https://fushekosove.rks-gov.net/news/njoftim-per-qytetaret-e-fushe-kosoves/",
+        "https://fushekosove.rks-gov.net/news/fushe-kosova-po-fuqizon-kapacitetet-per-menaxhimin-e-mbeturinave/"
       ],
       "https://lipjan.rks-gov.net/": [
         "https://lipjan.rks-gov.net",
@@ -1792,7 +1763,11 @@
         "https://luxdev.lu/en/news/luxembourg-supports-stronger-disaster-risk-governance-across-four-provinces-lao-pdr",
         "https://luxdev.lu/en/news/luxembourg-development-cooperation-backs-high-impact-business-innovations-mongolia",
         "https://luxdev.lu/en/news/luxdev-awarded-certificate-merit-vietnamese-ministry-finance",
-        "https://luxdev.lu/en/news/teaching-smarter-ai-200-tvet-teachers-lead-way-rwanda"
+        "https://luxdev.lu/en/news/teaching-smarter-ai-200-tvet-teachers-lead-way-rwanda",
+        "https://luxdev.lu/en/news/techlab-opens-new-opportunities-innovation-entrepreneurship-and-youth-employability-el",
+        "https://luxdev.lu/en/news/breaking-barriers-building-pathways-gender-justice",
+        "https://luxdev.lu/en/news/treaties-practice-lao-ministry-foreign-affairs-revives-forum-international-law-and-human",
+        "https://luxdev.lu/en/news?page=29"
       ],
       "https://kcsfoundation.org/en/grants/": [
         "https://grants.kcsfoundation.org/?language=en",
@@ -1837,7 +1812,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-16 08:11",
+    "last": "2026-12-16 16:09",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1927,7 +1902,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 176
+      "https://www.kosovofunding.org/": 177
     }
   },
   "tg_offset": 211607685,
