@@ -275,21 +275,6 @@
         "1"
       ]
     },
-    "4435557": {
-      "title": "“Avancimi dhe mirëmbajtja e web faqes së Agjencisë dhe hostimi ne Cloud”",
-      "buyer": "AGJENCIA PËR PARANDALIMIN E KORRUPSIONIT",
-      "deadline": "15.12.2026 13:30",
-      "value": "7,000.00",
-      "cats": [
-        "AI"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
-    },
     "4443902": {
       "title": "Shërbime të përkthimeve",
       "buyer": "MINISTRIA E PUNËVE TË JASHTME",
@@ -302,7 +287,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-17 13:27",
+  "last_run": "2026-12-17 13:37",
   "stats": {
     "2026-12-08": {
       "checks": 124,
@@ -362,7 +347,7 @@
       "grant_alerts": 0
     },
     "2026-12-17": {
-      "checks": 83,
+      "checks": 84,
       "new_tenders": 15,
       "matches": 0,
       "grant_alerts": 0
