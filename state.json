@@ -260,21 +260,6 @@
       ],
       "reminded": []
     },
-    "4434427": {
-      "title": "Shërbimet e përkrahjes për servera - Ritender",
-      "buyer": "INFRASTRUKTURA E HEKURUDHAVE TË KOSOVËS- INFRAKOS SH.A.",
-      "deadline": "15.12.2026 14:00",
-      "value": "7,000.00",
-      "cats": [
-        "AI"
-      ],
-      "reminded": [
-        "3",
-        "3",
-        "1",
-        "1"
-      ]
-    },
     "4443902": {
       "title": "Shërbime të përkthimeve",
       "buyer": "MINISTRIA E PUNËVE TË JASHTME",
@@ -287,7 +272,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-17 13:58",
+  "last_run": "2026-12-17 14:08",
   "stats": {
     "2026-12-08": {
       "checks": 124,
@@ -347,7 +332,7 @@
       "grant_alerts": 0
     },
     "2026-12-17": {
-      "checks": 86,
+      "checks": 87,
       "new_tenders": 15,
       "matches": 0,
       "grant_alerts": 0
