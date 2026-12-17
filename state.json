@@ -302,7 +302,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-17 13:17",
+  "last_run": "2026-12-17 13:27",
   "stats": {
     "2026-12-08": {
       "checks": 124,
@@ -362,7 +362,7 @@
       "grant_alerts": 0
     },
     "2026-12-17": {
-      "checks": 82,
+      "checks": 83,
       "new_tenders": 15,
       "matches": 0,
       "grant_alerts": 0
@@ -773,7 +773,16 @@
         "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten1-11-12-2026/",
         "https://minti.rks-gov.net/news/mundesi-te-reja-per-inovacion-ne-kosove/",
         "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten1-10-12-2026/",
-        "https://minti.rks-gov.net/news/ministrja-kusari-lila-ne-20-vjetorin-e-cefta-s-kosova-synon-integrim-te-shpejte-dhe-te-barabarte-ne-tregun-unik-evropian/"
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-ne-20-vjetorin-e-cefta-s-kosova-synon-integrim-te-shpejte-dhe-te-barabarte-ne-tregun-unik-evropian/",
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-ka-marre-pjese-ne-shenimin-e-12-vjetorit-te-keshillit-te-investitoreve-evropiane/",
+        "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-17-12-2026/",
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-dhe-mbasadorja-e-zvicres-ne-kosove-anne-lise-cattin-hennin-nenshkruajne-memorandum-bashkepunimi-per-pronesine-intelektuale/",
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-u-prit-ne-takim-nga-presidentja-e-kosoves-shiroka-pula/",
+        "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-16-12-2026/",
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-priti-ne-takim-ambasadoren-e-holandes-ne-kosove-astrid-de-vries/",
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-mori-pjese-ne-takimin-e-dyte-te-keshillit-per-zhvillim-industrial/",
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-priti-perfaqesuesit-e-forumit-nderkombetar-te-sigurise-ne-halifax-diskutuan-bashkepunimin-ne-industrine-e-mbrojtjes/",
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-prezantoi-punen-e-minti-t-ne-mbrojtjen-e-konsumatorit-dhe-hapat-e-reformes-drejt-tregut-evropian/"
       ],
       "https://me.rks-gov.net/": [
         "https://me.rks-gov.net/fusheveprimi-i-ministrise-se-ekonomise/",
@@ -1696,7 +1705,8 @@
         "https://mitroviceejugut.rks-gov.net/news/mitrovica-investon-ne-pajisje-te-reja-dhe-moderne-laboratorike-per-qkmf-ne/",
         "https://mitroviceejugut.rks-gov.net/news/mbahet-takimi-i-radhes-i-keshillit-komunal-per-siguri-ne-bashkesi/",
         "https://mitroviceejugut.rks-gov.net/news/mitrovica-hapi-festivalin-mbareshqiptar-te-komedise-mittrixfest/",
-        "https://mitroviceejugut.rks-gov.net/news/hapesirat-publike-ne-mitrovice-po-rregullohen-dhe-kthehen-ne-sherbim-te-qytetareve/"
+        "https://mitroviceejugut.rks-gov.net/news/hapesirat-publike-ne-mitrovice-po-rregullohen-dhe-kthehen-ne-sherbim-te-qytetareve/",
+        "https://mitroviceejugut.rks-gov.net/news/dshpi-shtrin-aktivitetet-e-mirembajtjes-se-hapesirave-publike-edhe-te-spitali-i-mitrovices/"
       ],
       "https://luxdev.lu/en/news": [
         "https://luxdev.lu/en/mentions-legales/politique-concernant-les-cookies",
@@ -1786,7 +1796,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-17 10:25",
+    "last": "2026-12-17 13:27",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1876,14 +1886,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 183,
-      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 1,
-      "https://prishtina.rks-gov.net/": 1,
-      "https://gjakova.rks-gov.net/": 1,
-      "https://podujeve.rks-gov.net/": 1,
-      "https://fushekosove.rks-gov.net/": 1,
-      "https://lipjan.rks-gov.net/": 1,
-      "https://mitroviceejugut.rks-gov.net/": 1
+      "https://www.kosovofunding.org/": 184
     }
   },
   "tg_offset": 211607685,
