@@ -251,7 +251,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-18 16:38",
+  "last_run": "2026-12-18 16:48",
   "stats": {
     "2026-12-09": {
       "checks": 146,
@@ -310,7 +310,7 @@
       "grant_alerts": 0
     },
     "2026-12-18": {
-      "checks": 102,
+      "checks": 103,
       "new_tenders": 18,
       "matches": 1,
       "grant_alerts": 0
@@ -468,7 +468,8 @@
         "http://invest.rks-gov.net",
         "https://kiesa.rks-gov.net/Page.aspx?id=1,5,1241",
         "https://kiesa.rks-gov.net/Page.aspx?id=1,5,1244",
-        "https://kiesa.rks-gov.net/Page.aspx?id=1,5,1245"
+        "https://kiesa.rks-gov.net/Page.aspx?id=1,5,1245",
+        "https://kiesa.rks-gov.net/Page.aspx?id=1,5,1246"
       ],
       "https://minti.rks-gov.net/shpalljet/": [
         "https://minti.rks-gov.net",
@@ -582,7 +583,8 @@
         "https://minti.rks-gov.net/wp-content/uploads/2026/10/APLIKACIONI-I-GRANTEVE-TE-INOVACIONIT-NE-TEKNOLOGJINE-E-INFORMACIONIT-DHE-TE-KOMUNIKIMIT-TIK-.docx",
         "https://minti.rks-gov.net/wp-content/uploads/2026/11/LISTA-PRELIMINARE-ME-NDERMARRJET-PERFITUESE-NGA-SKEMA-E-GRANTEVE-PER-PERKRAHJE-TE-NDERMARRJEVE-PER-INOVACION-NE-TEKNOLOGJINE-INFORMATIVE-DHE-TE-KOMUNIKIMIT-ITIK.pdf",
         "https://minti.rks-gov.net/wp-content/uploads/2026/12/LISTA-PRELIMINARE-ME-NDERMARRJET-PERFITUESE-NGA-SKEMA-E-GRANTEVE-PER-MBESHTETJEN-E-GRAVE-NDERMARRESE-NE-INOVACION.pdf",
-        "https://minti.rks-gov.net/wp-content/uploads/2026/12/LISTA-PERFUNDIMTARE-ME-NDERMARRJET-PERFITUESE-NGA-SKEMA-E-GRANTEVE-PER-SUBVENCIONIMIN-E-BIZNESEVE-ME-PRONESI-TE-GRAVE-NDERMARRESE.pdf"
+        "https://minti.rks-gov.net/wp-content/uploads/2026/12/LISTA-PERFUNDIMTARE-ME-NDERMARRJET-PERFITUESE-NGA-SKEMA-E-GRANTEVE-PER-SUBVENCIONIMIN-E-BIZNESEVE-ME-PRONESI-TE-GRAVE-NDERMARRESE.pdf",
+        "https://minti.rks-gov.net/wp-content/uploads/2026/12/LISTA-PERFUNDIMTARE.pdf"
       ],
       "https://minti.rks-gov.net/lajme/": [
         "https://minti.rks-gov.net",
@@ -1306,7 +1308,9 @@
         "https://podujeve.rks-gov.net/news/njoftim-per-zgjatjen-e-afatit-te-konsultimit-publik/",
         "https://podujeve.rks-gov.net/news/komuna-e-podujeves-vazhdon-mbeshtetjen-per-bizneset-dhe-ndermarrjet-publike/",
         "https://podujeve.rks-gov.net/news/anetare-te-kuvendit-komunal-dhe-ekzekutivit-te-podujeves-vizituan-bashkine-e-kavajes/",
-        "https://podujeve.rks-gov.net/news/nxenesit-e-shkolles-hamit-sejdiu-vizituan-komunen-e-podujeves/"
+        "https://podujeve.rks-gov.net/news/nxenesit-e-shkolles-hamit-sejdiu-vizituan-komunen-e-podujeves/",
+        "https://podujeve.rks-gov.net/news/komuna-e-podujeves-pranon-donacion-nje-autoambulance-nga-ministria-e-shendetesise/",
+        "https://podujeve.rks-gov.net/news/u-mbajt-debati-i-dyte-publik-per-ndryshimin-dhe-plotesimin-e-rregullores-per-menaxhimin-e-mbeturinave/"
       ],
       "https://fushekosove.rks-gov.net/": [
         "https://fushekosove.rks-gov.net",
@@ -1746,7 +1750,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-18 13:46",
+    "last": "2026-12-18 16:48",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1836,7 +1840,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 192
+      "https://www.kosovofunding.org/": 193
     }
   },
   "tg_offset": 211607685,
