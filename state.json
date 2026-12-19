@@ -207,7 +207,10 @@
       "cats": [
         "AI"
       ],
-      "reminded": []
+      "reminded": [
+        "3",
+        "3"
+      ]
     },
     "4429731": {
       "title": "“Zhvillimi , mirëmbajtja dhe përditësimi i ueb faqeve të IRK-ve dhe hostimi në Publik Cloud”",
@@ -251,7 +254,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-19 13:28",
+  "last_run": "2026-12-19 13:38",
   "stats": {
     "2026-12-10": {
       "checks": 146,
@@ -310,7 +313,7 @@
       "grant_alerts": 0
     },
     "2026-12-19": {
-      "checks": 83,
+      "checks": 84,
       "new_tenders": 0,
       "matches": 0,
       "grant_alerts": 0
