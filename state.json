@@ -299,10 +299,10 @@
       "new_tenders": 9,
       "matches": 0,
       "grant_alerts": 0,
-      "errors": 7
+      "errors": 8
     }
   },
-  "fail_count": 7,
+  "fail_count": 8,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
@@ -1747,7 +1747,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-21 14:50",
+    "last": "2026-12-21 17:59",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1837,7 +1837,18 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 216
+      "https://www.kosovofunding.org/": 217,
+      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 1,
+      "https://minti.rks-gov.net/shpalljet/": 1,
+      "https://minti.rks-gov.net/lajme/": 1,
+      "https://me.rks-gov.net/": 1,
+      "https://ojqfinancime.rks-gov.net/": 1,
+      "https://prishtina.rks-gov.net/": 1,
+      "https://gjakova.rks-gov.net/": 1,
+      "https://podujeve.rks-gov.net/": 1,
+      "https://fushekosove.rks-gov.net/": 1,
+      "https://lipjan.rks-gov.net/": 1,
+      "https://mitroviceejugut.rks-gov.net/": 1
     }
   },
   "tg_offset": 211607685,
