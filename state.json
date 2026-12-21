@@ -299,10 +299,10 @@
       "new_tenders": 9,
       "matches": 0,
       "grant_alerts": 0,
-      "errors": 23
+      "errors": 24
     }
   },
-  "fail_count": 23,
+  "fail_count": 24,
   "grants": {
     "seen": {
       "https://kiesa.rks-gov.net/page.aspx?id=1,134": [
@@ -1747,7 +1747,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-21 17:59",
+    "last": "2026-12-21 21:06",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1837,18 +1837,18 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 217,
-      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 1,
-      "https://minti.rks-gov.net/shpalljet/": 1,
-      "https://minti.rks-gov.net/lajme/": 1,
-      "https://me.rks-gov.net/": 1,
-      "https://ojqfinancime.rks-gov.net/": 1,
-      "https://prishtina.rks-gov.net/": 1,
-      "https://gjakova.rks-gov.net/": 1,
-      "https://podujeve.rks-gov.net/": 1,
-      "https://fushekosove.rks-gov.net/": 1,
-      "https://lipjan.rks-gov.net/": 1,
-      "https://mitroviceejugut.rks-gov.net/": 1
+      "https://www.kosovofunding.org/": 218,
+      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 2,
+      "https://minti.rks-gov.net/shpalljet/": 2,
+      "https://minti.rks-gov.net/lajme/": 2,
+      "https://me.rks-gov.net/": 2,
+      "https://ojqfinancime.rks-gov.net/": 2,
+      "https://prishtina.rks-gov.net/": 2,
+      "https://gjakova.rks-gov.net/": 2,
+      "https://podujeve.rks-gov.net/": 2,
+      "https://fushekosove.rks-gov.net/": 2,
+      "https://lipjan.rks-gov.net/": 2,
+      "https://mitroviceejugut.rks-gov.net/": 2
     }
   },
   "tg_offset": 211607685,
