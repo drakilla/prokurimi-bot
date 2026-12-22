@@ -235,7 +235,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-22 15:47",
+  "last_run": "2026-12-22 15:57",
   "stats": {
     "2026-12-13": {
       "errors": 116,
@@ -295,7 +295,7 @@
       "errors": 30
     },
     "2026-12-22": {
-      "checks": 74,
+      "checks": 75,
       "new_tenders": 17,
       "matches": 0,
       "grant_alerts": 0
@@ -812,7 +812,89 @@
         "https://me.rks-gov.net/wp-content/uploads/2026/12/DSC9664-scaled.jpg",
         "https://me.rks-gov.net/wp-content/uploads/2026/12/DSC9580-scaled.jpg",
         "https://me.rks-gov.net/wp-content/uploads/2026/12/DSC9541-scaled.jpg",
-        "https://me.rks-gov.net/blog/qeveria-obligon-kek-un-te-siguroje-energjine-elektrike-qe-mungon-nga-njesia-b1-per-te-rritur-sigurine-e-furnizimit/"
+        "https://me.rks-gov.net/blog/qeveria-obligon-kek-un-te-siguroje-energjine-elektrike-qe-mungon-nga-njesia-b1-per-te-rritur-sigurine-e-furnizimit/",
+        "https://me.rks-gov.net/staff/triera-kasumi-berisha/",
+        "https://me.rks-gov.net/sekretarja-e-pergjithshme/",
+        "https://me.rks-gov.net/detyrat-dhe-pergjegjesite-e-sekretarit-te-pergjithshem-2/",
+        "https://me.rks-gov.net/departamenti-i-integrimit-evropian-dhe-koordinimit-te-politikave/",
+        "https://me.rks-gov.net/departamenti-per-buxhet-dhe-financa/",
+        "https://me.rks-gov.net/njesia-e-inspektimit-te-energjise/",
+        "https://me.rks-gov.net/njesia-e-auditimit-te-brendshem/",
+        "https://me.rks-gov.net/divizioni-per-komunikim-me-publikun/",
+        "https://njpmnp.rks-gov.net/",
+        "https://me.rks-gov.net/lajme",
+        "https://me.rks-gov.net/news/ministria-e-ekonomise-nenshkruan-kontraten-per-ndertimin-e-parkut-me-ere-me-kapacitet-prej-98-mw-ne-kosove/",
+        "https://me.rks-gov.net/news/qeveria-obligon-kek-un-te-siguroje-energjine-elektrike-qe-mungon-nga-njesia-b1-per-te-rritur-sigurine-e-furnizimit/",
+        "https://me.rks-gov.net/news/ministria-e-ekonomise-ndan-300-mije-euro-per-mbeshtetjen-e-ngrohtores-se-qytetit-ne-gjakove/",
+        "https://me.rks-gov.net/news/permbyllet-kryesimi-i-komunitetit-te-energjise-nga-republika-e-kosoves/",
+        "https://njoftimet/",
+        "https://me.rks-gov.net/legjislacioni-energjia/",
+        "https://me.rks-gov.net/lejet-dhe-licencat/",
+        "https://me.rks-gov.net/konflikt-interesi/",
+        "https://me.rks-gov.net/mbrojtja-nga-diskriminimi/",
+        "https://me.rks-gov.net/platforma-e-konsultimeve/",
+        "https://me.rks-gov.net/pyetje-te-shpeshta/",
+        "https://konsultimet.rks-gov.net/",
+        "https://mint-test.rks-gov.net/wp-content/uploads/2026/10/Screenshot-2026-10-05-104422.png",
+        "https://mint-test.rks-gov.net/wp-content/uploads/2026/10/Screenshot-2026-10-05-104525.png",
+        "https://mint-test.rks-gov.net/wp-content/uploads/2026/10/Screenshot-2026-10-05-104728.png",
+        "https://me.rks-gov.net/wp-content/uploads/2026/12/ME-1-scaled.jpg",
+        "https://mint-test.rks-gov.net/wp-content/uploads/2023/04/Ministria-e-Ekonomise-logo.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/12/DSC9549-scaled-1.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2024/09/Llogo_e_ME-2022.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/11/Foto-2-3-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/11/Foto-1-2-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/11/Foto-1-1-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/11/Foto-11-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/10/Foto-1-6-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/10/Foto-2-6-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/10/Full-kualitet-1-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/10/IMG-20261012-WA0000.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/10/IMG-20261009-WA0001-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/10/projki-i-baterive.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/10/Foto-1-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/09/Foto-1-Zatriq-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/08/Foto-2-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/08/5V9A0272-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/07/shtyrja-e-afatit.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/07/Infosesion-poster.png",
+        "https://me.rks-gov.net/wp-content/uploads/2026/07/Skema-per-ndermarrje.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/07/D1SC09826-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/06/DSC08383-scaled-1.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/06/SIF-2026-12-1.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/05/Foto-1-scaled-1.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/04/IMG-20260402-WA0046.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/04/DSC00742-1200x800-1.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/04/IMG-b51f918586f2c6fdd3c5023c04efac3a-V.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/04/659073152_1387892056712168_4725583217125863193_n.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/03/Foto-1-4-scaled.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/03/Rizvanolli-ne-toronto.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/03/Rizvanolli-ne-Toronto.png",
+        "https://me.rks-gov.net/wp-content/uploads/2026/03/Rizvanolli-Washington-DC-2.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/03/kryeministri-Getoari.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/03/Mjeku-ne-Trepce.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/02/skemat-solare-1-1.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/02/Foto-1-4-scaled-1.jpg",
+        "https://me.rks-gov.net/wp-content/uploads/2026/02/IMG-20260124-WA0006-e1769415594742.jpg",
+        "https://mail.rks-gov.net/owa/auth/logon.aspx?replaceCurrent=1&url=https%3a%2f%2fmail.rks-gov.net%2fowa%2f",
+        "https://www.rks-gov.net/",
+        "https://president-ksgov.net/",
+        "https://www.kuvendikosoves.org/",
+        "https://kryeministri.rks-gov.net/",
+        "https://gzk.rks-gov.net/default.aspx?index=1",
+        "https://www.ero-ks.org/zrre/sq/ballina",
+        "https://kostt.com/",
+        "https://www.energy-community.org/enc-lex/law/treaty.html",
+        "https://fkee-rks.net",
+        "https://kek-energy.com",
+        "https://kosovo-mining.org",
+        "https://energy.ec.europa.eu",
+        "https://entsoe.eu",
+        "http://pifc.mf-rks.org:8085/pifc/public/login.php",
+        "https://mint-test.rks-gov.net/wp-content/uploads/2026/10/Kushtetuta.e.Republikes.se_.Kosoves.pdf",
+        "https://mint-test.rks-gov.net/wp-content/uploads/2026/10/flamuri_republikes_se_kosoves.pdf",
+        "https://mint-test.rks-gov.net/wp-content/uploads/2026/10/stema_republikes_se_kosoves.pdf",
+        "https://mint-test.rks-gov.net/wp-content/uploads/2026/10/Himni-i-Kosoves.mp3"
       ],
       "https://ojqfinancime.rks-gov.net/": [
         "https://ojqfinancime.rks-gov.net/",
@@ -1395,7 +1477,8 @@
         "https://fushekosove.rks-gov.net/news/fushe-kosova-po-fuqizon-kapacitetet-per-menaxhimin-e-mbeturinave/",
         "https://fushekosove.rks-gov.net/news/komuna-e-fushe-kosoves-nderon-sportistet-dhe-krijuesit-me-te-suksesshem-te-vitit-2026/",
         "https://fushekosove.rks-gov.net/news/eshte-drejt-perfundimit-rregullimi-i-trotuareve-ne-graboc-te-poshtem/",
-        "https://fushekosove.rks-gov.net/news/perfundon-renovimi-dhe-zgjerimi-i-rruges-gjin-gazulli-ne-miradi-te-poshtme/"
+        "https://fushekosove.rks-gov.net/news/perfundon-renovimi-dhe-zgjerimi-i-rruges-gjin-gazulli-ne-miradi-te-poshtme/",
+        "https://fushekosove.rks-gov.net/news/fushe-kosova-pjese-e-iniciativave-per-zhvillimin-e-turizmit-rajonal/"
       ],
       "https://lipjan.rks-gov.net/": [
         "https://lipjan.rks-gov.net",
@@ -1506,7 +1589,10 @@
         "https://lipjan.rks-gov.net/news/kryetari-ahmeti-nenshkruan-memorandum-bashkepunimi-me-oden-e-hotelierise-dhe-turizmit-te-kosoves/",
         "https://lipjan.rks-gov.net/news/kryetari-ahmeti-nenshkruan-memorandum-mirekuptimi-per-mbeshtetjen-e-punesimit-te-grave/",
         "https://lipjan.rks-gov.net/news/kpf-mban-mbledhjen-e-10-te-me-radhe/",
-        "https://lipjan.rks-gov.net/event/ftese-per-takim-publik-me-kryetarin-e-komunes-z-imri-ahmeti-2/"
+        "https://lipjan.rks-gov.net/event/ftese-per-takim-publik-me-kryetarin-e-komunes-z-imri-ahmeti-2/",
+        "https://lipjan.rks-gov.net/news/kryetari-ahmeti-organizon-ceremonine-tradicionale-per-permbylljen-e-vitit-2026/",
+        "https://lipjan.rks-gov.net/news/kryetari-ahmeti-mbajti-takim-publik-me-qytetaret-4/",
+        "https://lipjan.rks-gov.net/news/mbahet-mbledhja-e-peste-e-kksb-se-per-vitin-2026/"
       ],
       "https://mitroviceejugut.rks-gov.net/": [
         "https://mitroviceejugut.rks-gov.net",
@@ -1708,7 +1794,8 @@
         "https://luxdev.lu/en/news/together-lets-keep-weaving-future",
         "https://luxdev.lu/en/news/shaping-rwandas-future-tvet-centre-excellence-hospitality-and-tourism",
         "https://luxdev.lu/en/news/16-days-activism-strengthening-gbv-prevention-and-response-tvet-schools",
-        "https://luxdev.lu/en/news/orange-world-building-climate-resilience-through-inclusion-and-accountability-hue"
+        "https://luxdev.lu/en/news/orange-world-building-climate-resilience-through-inclusion-and-accountability-hue",
+        "https://luxdev.lu/en/news/steering-committees-provide-strategic-direction-ongoing-health-projects-mongolia"
       ],
       "https://kcsfoundation.org/en/grants/": [
         "https://grants.kcsfoundation.org/?language=en",
@@ -1753,7 +1840,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-22 12:55",
+    "last": "2026-12-22 15:57",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1843,7 +1930,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 222
+      "https://www.kosovofunding.org/": 223
     }
   },
   "tg_offset": 211607685,
