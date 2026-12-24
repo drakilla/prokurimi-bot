@@ -204,7 +204,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-24 21:32",
+  "last_run": "2026-12-24 21:42",
   "stats": {
     "2026-12-15": {
       "checks": 82,
@@ -262,7 +262,7 @@
       "grant_alerts": 0
     },
     "2026-12-24": {
-      "checks": 100,
+      "checks": 101,
       "new_tenders": 14,
       "matches": 0,
       "grant_alerts": 0
@@ -875,7 +875,11 @@
         "https://me.rks-gov.net/wp-content/uploads/2026/10/Himni-i-Kosoves.mp3",
         "https://me.rks-gov.net/njpmnp",
         "https://me.rks-gov.net/news/kru-mitrovica-me-dyfishim-te-arketimit-zgjerim-te-sherbimeve-dhe-investime-strategjike/",
-        "https://me.rks-gov.net/wp-content/uploads/2026/12/23.12.2026-ZKM-6-scaled.jpg"
+        "https://me.rks-gov.net/wp-content/uploads/2026/12/23.12.2026-ZKM-6-scaled.jpg",
+        "https://me.rks-gov.net/news/miratohet-ligji-per-eficience-te-energjise-me-pak-konsum-me-pak-shpenzime-dhe-me-shume-mundesi-per-investime/",
+        "https://me.rks-gov.net/news/kuvendi-miraton-ligjin-per-rregullatorin-e-energjise-me-shume-mbrojtje-per-qytetaret-dhe-me-shume-mundesi-per-bizneset/",
+        "https://me.rks-gov.net/wp-content/uploads/2026/12/Ligji-per-eficience-2026.png",
+        "https://me.rks-gov.net/wp-content/uploads/2026/12/Ligji-per-rregullatorin-e-energjise-2026.png"
       ],
       "https://ojqfinancime.rks-gov.net/": [
         "https://ojqfinancime.rks-gov.net/",
@@ -1827,7 +1831,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-24 18:39",
+    "last": "2026-12-24 21:42",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1917,7 +1921,7 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 238
+      "https://www.kosovofunding.org/": 239
     }
   },
   "tg_offset": 211607685,
