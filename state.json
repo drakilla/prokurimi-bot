@@ -151,7 +151,10 @@
       "cats": [
         "TCC"
       ],
-      "reminded": []
+      "reminded": [
+        "3",
+        "3"
+      ]
     },
     "4429731": {
       "title": "“Zhvillimi , mirëmbajtja dhe përditësimi i ueb faqeve të IRK-ve dhe hostimi në Publik Cloud”",
@@ -195,7 +198,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-25 13:24",
+  "last_run": "2026-12-25 13:34",
   "stats": {
     "2026-12-16": {
       "checks": 115,
@@ -253,7 +256,7 @@
       "grant_alerts": 0
     },
     "2026-12-25": {
-      "checks": 82,
+      "checks": 83,
       "new_tenders": 12,
       "matches": 0,
       "grant_alerts": 0
