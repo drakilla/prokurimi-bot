@@ -188,7 +188,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-29 11:02",
+  "last_run": "2026-12-29 11:12",
   "stats": {
     "2026-12-20": {
       "checks": 146,
@@ -246,7 +246,7 @@
       "grant_alerts": 0
     },
     "2026-12-29": {
-      "checks": 68,
+      "checks": 69,
       "new_tenders": 13,
       "matches": 0,
       "grant_alerts": 0
@@ -1354,7 +1354,10 @@
         "https://podujeve.rks-gov.net/news/nxenesit-e-shkolles-hamit-sejdiu-vizituan-komunen-e-podujeves/",
         "https://podujeve.rks-gov.net/news/komuna-e-podujeves-pranon-donacion-nje-autoambulance-nga-ministria-e-shendetesise/",
         "https://podujeve.rks-gov.net/news/u-mbajt-debati-i-dyte-publik-per-ndryshimin-dhe-plotesimin-e-rregullores-per-menaxhimin-e-mbeturinave/",
-        "https://podujeve.rks-gov.net/news/u-mbajt-ora-e-madhe-letrare-ne-kuader-te-takimeve-te-kultures-kadri-kadriu/"
+        "https://podujeve.rks-gov.net/news/u-mbajt-ora-e-madhe-letrare-ne-kuader-te-takimeve-te-kultures-kadri-kadriu/",
+        "https://podujeve.rks-gov.net/news/komiteti-per-komunitete-miratoi-planin-e-punes-per-vitin-2027/",
+        "https://podujeve.rks-gov.net/news/kuvendi-i-komunes-se-podujeves-vazhdoi-mbledhjen-shqyrtoi-dhe-miratoi-pikat-e-rendit-te-dites/",
+        "https://podujeve.rks-gov.net/news/mbahet-darka-e-fundvitit-me-punetoret-e-administrates-se-komunes/"
       ],
       "https://fushekosove.rks-gov.net/": [
         "https://fushekosove.rks-gov.net",
@@ -1728,7 +1731,9 @@
         "https://mitroviceejugut.rks-gov.net/news/kuvendi-komunal-i-mitrovices-mban-mbledhjen-e-fundit-per-vitin-2026/",
         "https://mitroviceejugut.rks-gov.net/news/perfundojne-punimet-ne-rrugen-kryesore-te-lagjes-bair-me-gjithe-infrastrukturen-percjellese/",
         "https://mitroviceejugut.rks-gov.net/news/2-3-km-asfaltim-kane-perfunduar-deri-me-tani-ne-fshatin-vllahi/",
-        "https://mitroviceejugut.rks-gov.net/news/ndricimi-publik-vazhdon-te-rregullohet-ne-cdo-rruge-e-hapesire-publike/"
+        "https://mitroviceejugut.rks-gov.net/news/ndricimi-publik-vazhdon-te-rregullohet-ne-cdo-rruge-e-hapesire-publike/",
+        "https://mitroviceejugut.rks-gov.net/news/nenkryetari-enis-osmani-perkujton-30-vjetorin-e-renies-se-heroit-kombetar-mehe-uka/",
+        "https://mitroviceejugut.rks-gov.net/news/lagjja-bair-me-rruge-sinjalizim-trotuar-dhe-ndricim-tashme-te-perfunduar-me-2-km-gjatesi/"
       ],
       "https://luxdev.lu/en/news": [
         "https://luxdev.lu/en/mentions-legales/politique-concernant-les-cookies",
@@ -1823,7 +1828,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-29 08:09",
+    "last": "2026-12-29 11:12",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1913,7 +1918,8 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 274
+      "https://www.kosovofunding.org/": 275,
+      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 1
     }
   },
   "tg_offset": 211607685,
