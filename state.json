@@ -188,7 +188,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-29 14:05",
+  "last_run": "2026-12-29 14:15",
   "stats": {
     "2026-12-20": {
       "checks": 146,
@@ -246,7 +246,7 @@
       "grant_alerts": 0
     },
     "2026-12-29": {
-      "checks": 87,
+      "checks": 88,
       "new_tenders": 13,
       "matches": 0,
       "grant_alerts": 0
@@ -1456,7 +1456,8 @@
         "https://fushekosove.rks-gov.net/news/perfundon-renovimi-dhe-zgjerimi-i-rruges-gjin-gazulli-ne-miradi-te-poshtme/",
         "https://fushekosove.rks-gov.net/news/fushe-kosova-pjese-e-iniciativave-per-zhvillimin-e-turizmit-rajonal/",
         "https://fushekosove.rks-gov.net/news/prezantohen-tri-skenaret-e-zhvillimit-hapesinor-te-fushe-kosoves-per-periudhen-2027-2035-qytetaret-ftohen-te-kontribuojne-me-ide-dhe-propozime/",
-        "https://fushekosove.rks-gov.net/news/cerdhe-publike-objektit-te-ish-administrates-prane-stacionit-hekurudhor-i-jepet-destinim-i-ri/"
+        "https://fushekosove.rks-gov.net/news/cerdhe-publike-objektit-te-ish-administrates-prane-stacionit-hekurudhor-i-jepet-destinim-i-ri/",
+        "https://fushekosove.rks-gov.net/news/komuna-e-fushe-kosoves-ndan-mirenjohje-per-bizneset-organizatat-dhe-shoqatat-kontribuuese-gjate-vitit-2026/"
       ],
       "https://lipjan.rks-gov.net/": [
         "https://lipjan.rks-gov.net",
@@ -1828,7 +1829,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-29 11:12",
+    "last": "2026-12-29 14:15",
     "recent": [
       {
         "date": "04.12.2026",
@@ -1918,8 +1919,8 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 275,
-      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 1
+      "https://www.kosovofunding.org/": 276,
+      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 2
     }
   },
   "tg_offset": 211607685,
