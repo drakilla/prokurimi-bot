@@ -169,7 +169,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-30 14:27",
+  "last_run": "2026-12-30 14:37",
   "stats": {
     "2026-12-21": {
       "checks": 102,
@@ -227,10 +227,10 @@
       "grant_alerts": 0
     },
     "2026-12-30": {
-      "checks": 89,
+      "checks": 90,
       "new_tenders": 13,
       "matches": 0,
-      "grant_alerts": 0
+      "grant_alerts": 1
     }
   },
   "fail_count": 0,
@@ -660,7 +660,19 @@
         "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-18-12-2026/",
         "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-datat-20-21-12-2026/",
         "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-19-12-2026/",
-        "https://minti.rks-gov.net/news/ministrja-kusari-lila-ka-takuar-takimin-me-prefektin-e-milanos-dott-claudio-sgaraglia/"
+        "https://minti.rks-gov.net/news/ministrja-kusari-lila-ka-takuar-takimin-me-prefektin-e-milanos-dott-claudio-sgaraglia/",
+        "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-30-12-2026/",
+        "https://minti.rks-gov.net/news/kuvendi-miraton-ne-lexim-te-dyte-projektligjin-per-pagesat-e-vonuara-ne-transaksionet-tregtare/",
+        "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-29-12-2026/",
+        "https://minti.rks-gov.net/news/zevendesministri-mehmeti-mori-pjese-ne-darken-e-investitoreve-me-perfaqesues-te-mbi-200-bizneseve-shqiptare/",
+        "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-datat-27-28-12-2026/",
+        "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-26-12-2026/",
+        "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-25-12-2026/",
+        "https://minti.rks-gov.net/news/mbahet-takimi-konstituiv-i-bordit-per-masat-e-perkohshme-per-produktet-themelore-ne-raste-te-vecanta-te-destabilizimit-ne-treg/",
+        "https://minti.rks-gov.net/news/cmimet-e-derivateve-te-naftes-per-daten-24-12-2026/",
+        "https://minti.rks-gov.net/news/1-57-milione-euro-grante-per-66-biznese-mbeshtetje-per-grate-ndermarrese-dhe-sektorin-e-tik-ut/",
+        "https://minti.rks-gov.net/news/ministrja-e-minti-t-mimoza-kusari-lila-ka-pritur-ne-takim-ministrin-per-marredhenie-ndermjet-bashkesive-te-maqedonise-se-veriut-z-agon-ferati/",
+        "https://minti.rks-gov.net/news/ministrja-mimoza-kusari-lila-ne-komisionin-parlamentar-per-mbikeqyrjen-e-financave-publike-ka-prezantuar-masat-e-minti-t-per-adresimin-e-rekomandimeve-te-auditorit-te-pergjithshem/"
       ],
       "https://me.rks-gov.net/": [
         "https://me.rks-gov.net/fusheveprimi-i-ministrise-se-ekonomise/",
@@ -1439,7 +1451,8 @@
         "https://fushekosove.rks-gov.net/news/fushe-kosova-pjese-e-iniciativave-per-zhvillimin-e-turizmit-rajonal/",
         "https://fushekosove.rks-gov.net/news/prezantohen-tri-skenaret-e-zhvillimit-hapesinor-te-fushe-kosoves-per-periudhen-2027-2035-qytetaret-ftohen-te-kontribuojne-me-ide-dhe-propozime/",
         "https://fushekosove.rks-gov.net/news/cerdhe-publike-objektit-te-ish-administrates-prane-stacionit-hekurudhor-i-jepet-destinim-i-ri/",
-        "https://fushekosove.rks-gov.net/news/komuna-e-fushe-kosoves-ndan-mirenjohje-per-bizneset-organizatat-dhe-shoqatat-kontribuuese-gjate-vitit-2026/"
+        "https://fushekosove.rks-gov.net/news/komuna-e-fushe-kosoves-ndan-mirenjohje-per-bizneset-organizatat-dhe-shoqatat-kontribuuese-gjate-vitit-2026/",
+        "https://fushekosove.rks-gov.net/news/njoftim-per-mergimtaret-parkingje-falas-dhe-orar-shtese-per-sherbime-administrative/"
       ],
       "https://lipjan.rks-gov.net/": [
         "https://lipjan.rks-gov.net",
@@ -1811,8 +1824,18 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-30 11:35",
+    "last": "2026-12-30 14:37",
     "recent": [
+      {
+        "date": "30.12.2026",
+        "text": "1.57 milionë euro grante për 66 biznese, mbështetje për gratë ndërmarrëse dhe sektorin e TIK-ut 23/12/2026 Ministrja e Industrisë, Ndërmarrësisë, Tregtisë dhe Inovacionit, Mimoza Kusari-Lila, së bashku me kryeministrin Albin Kurti, morën pjesë në cer",
+        "src": "MINTI - Lajme",
+        "url": "https://minti.rks-gov.net/news/1-57-milione-euro-grante-per-66-biznese-mbeshtetje-per-grate-ndermarrese-dhe-sektorin-e-tik-ut/",
+        "tags": [
+          "AI",
+          "BIZ"
+        ]
+      },
       {
         "date": "04.12.2026",
         "text": "Është hapur konkursi për zgjedhjen e lauratëve të vitit 2026 03/12/2026 Drejtoria për Kulturë, Rini dhe Sport e Komunës së Fushë Kosovës shpall Konkurs publik për përzgjedhjen e laureatëve të vitit...",
@@ -1901,8 +1924,9 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 283,
-      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 9
+      "https://www.kosovofunding.org/": 284,
+      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 10,
+      "https://minti.rks-gov.net/shpalljet/": 1
     }
   },
   "tg_offset": 211607685,
