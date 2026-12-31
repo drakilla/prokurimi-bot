@@ -178,7 +178,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-31 22:04",
+  "last_run": "2026-12-31 22:14",
   "stats": {
     "2026-12-22": {
       "checks": 123,
@@ -235,7 +235,7 @@
       "grant_alerts": 1
     },
     "2026-12-31": {
-      "checks": 121,
+      "checks": 122,
       "new_tenders": 24,
       "matches": 0,
       "grant_alerts": 0,
@@ -1833,7 +1833,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-31 19:10",
+    "last": "2026-12-31 22:14",
     "recent": [
       {
         "date": "30.12.2026",
@@ -1933,18 +1933,18 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 293,
-      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 19,
-      "https://minti.rks-gov.net/shpalljet/": 10,
-      "https://minti.rks-gov.net/lajme/": 9,
-      "https://me.rks-gov.net/": 9,
-      "https://ojqfinancime.rks-gov.net/": 9,
-      "https://prishtina.rks-gov.net/": 9,
-      "https://gjakova.rks-gov.net/": 9,
-      "https://podujeve.rks-gov.net/": 9,
-      "https://fushekosove.rks-gov.net/": 9,
-      "https://lipjan.rks-gov.net/": 9,
-      "https://mitroviceejugut.rks-gov.net/": 9
+      "https://www.kosovofunding.org/": 294,
+      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 20,
+      "https://minti.rks-gov.net/shpalljet/": 11,
+      "https://minti.rks-gov.net/lajme/": 10,
+      "https://me.rks-gov.net/": 10,
+      "https://ojqfinancime.rks-gov.net/": 10,
+      "https://prishtina.rks-gov.net/": 10,
+      "https://gjakova.rks-gov.net/": 10,
+      "https://podujeve.rks-gov.net/": 10,
+      "https://fushekosove.rks-gov.net/": 10,
+      "https://lipjan.rks-gov.net/": 10,
+      "https://mitroviceejugut.rks-gov.net/": 10
     }
   },
   "tg_offset": 211607685,
