@@ -1,20 +1,5 @@
 {
   "seen": [
-    "4444892",
-    "4446195",
-    "4446507",
-    "4446537",
-    "4446606",
-    "4446688",
-    "4446742",
-    "4447032",
-    "4447045",
-    "4447114",
-    "4447182",
-    "4447309",
-    "4447326",
-    "4447468",
-    "4447552",
     "4447740",
     "4447958",
     "4448076",
@@ -169,15 +154,8 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2026-12-30 21:46",
+  "last_run": "2026-12-31 00:49",
   "stats": {
-    "2026-12-21": {
-      "checks": 102,
-      "new_tenders": 9,
-      "matches": 0,
-      "grant_alerts": 0,
-      "errors": 30
-    },
     "2026-12-22": {
       "checks": 123,
       "new_tenders": 17,
@@ -231,6 +209,12 @@
       "new_tenders": 13,
       "matches": 0,
       "grant_alerts": 1
+    },
+    "2026-12-31": {
+      "checks": 1,
+      "new_tenders": 0,
+      "matches": 0,
+      "grant_alerts": 0
     }
   },
   "fail_count": 0,
@@ -1824,7 +1808,7 @@
         "https://www.instagram.com/kcsf_foundation/"
       ]
     },
-    "last": "2026-12-30 20:44",
+    "last": "2026-12-31 00:49",
     "recent": [
       {
         "date": "30.12.2026",
@@ -1924,18 +1908,18 @@
       }
     ],
     "broken": {
-      "https://www.kosovofunding.org/": 286,
-      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 12,
-      "https://minti.rks-gov.net/shpalljet/": 3,
-      "https://minti.rks-gov.net/lajme/": 2,
-      "https://me.rks-gov.net/": 2,
-      "https://ojqfinancime.rks-gov.net/": 2,
-      "https://prishtina.rks-gov.net/": 2,
-      "https://gjakova.rks-gov.net/": 2,
-      "https://podujeve.rks-gov.net/": 2,
-      "https://fushekosove.rks-gov.net/": 2,
-      "https://lipjan.rks-gov.net/": 2,
-      "https://mitroviceejugut.rks-gov.net/": 2
+      "https://www.kosovofunding.org/": 287,
+      "https://kiesa.rks-gov.net/page.aspx?id=1,134": 13,
+      "https://minti.rks-gov.net/shpalljet/": 4,
+      "https://minti.rks-gov.net/lajme/": 3,
+      "https://me.rks-gov.net/": 3,
+      "https://ojqfinancime.rks-gov.net/": 3,
+      "https://prishtina.rks-gov.net/": 3,
+      "https://gjakova.rks-gov.net/": 3,
+      "https://podujeve.rks-gov.net/": 3,
+      "https://fushekosove.rks-gov.net/": 3,
+      "https://lipjan.rks-gov.net/": 3,
+      "https://mitroviceejugut.rks-gov.net/": 3
     }
   },
   "tg_offset": 211607685,
