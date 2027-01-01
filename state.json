@@ -187,7 +187,7 @@
     }
   },
   "first_run_done": true,
-  "last_run": "2027-01-01 14:09",
+  "last_run": "2027-01-01 14:19",
   "stats": {
     "2026-12-23": {
       "checks": 147,
@@ -245,7 +245,7 @@
       "errors": 1
     },
     "2027-01-01": {
-      "checks": 80,
+      "checks": 81,
       "new_tenders": 17,
       "matches": 1,
       "errors": 1,
